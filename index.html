@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>UNICO · Grand Opening</title>
+<meta name="description" content="Your future starts here. Join the opening of the first UNICO Career Hub.">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,600;0,800;1,800&display=swap" rel="stylesheet">
+<style>
+:root{--v:#6d33e8;--lav:#c9b8ff;--blue:#4CA8F4;--ink:#1a0b6e;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;color:#fff;font:400 16px/1.55 Poppins,"Segoe UI",system-ui,sans-serif;overflow-x:hidden;background:radial-gradient(60% 40% at 15% 8%,rgba(109,51,232,.6),transparent 70%),radial-gradient(50% 35% at 95% 55%,rgba(76,168,244,.22),transparent 70%),linear-gradient(180deg,#0a0536,#190b78 45%,#0a0536);background-attachment:fixed}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(2px 2px at 12% 22%,#fff,transparent),radial-gradient(2px 2px at 70% 12%,#fff,transparent),radial-gradient(1.5px 1.5px at 40% 60%,#fff,transparent),radial-gradient(2px 2px at 88% 78%,#fff,transparent),radial-gradient(1.5px 1.5px at 22% 90%,#fff,transparent),radial-gradient(2px 2px at 55% 35%,#fff,transparent);animation:tw 5s ease-in-out infinite alternate}
+@keyframes tw{to{opacity:.2}}
+[hidden]{display:none!important}
+.wrap{max-width:980px;margin:auto;padding:0 20px}
+section{padding:54px 0}
+h1{font-size:clamp(2.6rem,11vw,4.6rem);font-weight:800;line-height:1.02;margin:10px 0 16px;letter-spacing:-.03em}
+h1 em{font-style:italic;background:linear-gradient(90deg,#c9b8ff,#ff9fe5,#9ad0ff);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 18px rgba(201,184,255,.5))}
+h2{font-size:clamp(1.8rem,7vw,2.6rem);font-weight:800;line-height:1.1;margin:0 0 8px;letter-spacing:-.02em}
+h3{margin:12px 0 0;font-size:1.3rem;font-weight:800;letter-spacing:.06em}
+p{margin:0 0 14px;color:#ddd6ff}.sub{color:var(--lav)}
+.top{display:flex;align-items:center;gap:14px;padding-top:22px;padding-bottom:6px}
+.top img{height:44px;width:auto}.sep{width:2px;height:40px;background:#fff}
+.top b{display:block;font-size:1.35rem;font-weight:800;letter-spacing:.06em;line-height:1.1}
+.top small{font-size:.62rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+.hero{position:relative;display:grid;gap:26px;align-items:center;padding-top:34px}
+.hero::before{content:"";position:absolute;right:-25%;bottom:-25%;width:95%;aspect-ratio:1;border-radius:50%;z-index:-1;pointer-events:none;background:repeating-radial-gradient(circle,rgba(167,139,250,.28) 0 2px,transparent 2px 16px);-webkit-mask-image:radial-gradient(circle,#000 15%,transparent 68%);mask-image:radial-gradient(circle,#000 15%,transparent 68%)}
+@media(min-width:820px){.hero{grid-template-columns:1.1fr 1fr}.cards{grid-template-columns:repeat(3,1fr)}.reg{grid-template-columns:1fr 1fr}}
+.eye{letter-spacing:.3em;font-weight:800;font-size:.8rem;color:var(--lav);margin:0}
+.lead{font-size:1.2rem;color:#fff}
+.tag{display:inline-block;background:var(--v);border-radius:999px;padding:10px 26px;font-weight:800;letter-spacing:.14em;font-size:.85rem;box-shadow:0 0 34px rgba(109,51,232,.8);margin:4px 0 16px}
+.btn,.pill,.go{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:12px 28px;border-radius:999px;font:700 1rem Poppins,sans-serif;text-decoration:none;border:0;cursor:pointer;transition:transform .25s,box-shadow .25s,background .25s}
+.btn{background:#fff;color:var(--ink);box-shadow:0 0 30px rgba(255,255,255,.3)}
+.btn:hover,.btn:focus-visible{transform:translateY(-3px);box-shadow:0 0 44px rgba(201,184,255,.9);outline:none}
+.pill{border:2px solid var(--lav);background:rgba(255,255,255,.06);color:#fff;min-height:46px;padding:8px 20px}
+.pill:hover,.pill:focus-visible{background:var(--lav);color:var(--ink);outline:none}
+.go{width:100%;background:linear-gradient(90deg,#5b21d8,#8b5cf6);color:#fff;letter-spacing:.14em;font-weight:800;box-shadow:0 0 30px rgba(109,51,232,.7)}
+.go:hover:not(:disabled){transform:translateY(-2px);box-shadow:0 0 44px rgba(139,92,246,1)}
+.go:disabled{opacity:.7;cursor:default}
+.orb{position:relative;width:min(92vw,380px);aspect-ratio:1;margin:10px auto}
+.rg{position:absolute;border-radius:50%;border:1.5px dashed rgba(201,184,255,.5);animation:spin 80s linear infinite}
+.a{inset:2%}.b{inset:16%;border:3px solid rgba(167,139,250,.6);animation:none;box-shadow:inset 0 0 40px rgba(109,51,232,.6),0 0 40px rgba(109,51,232,.5)}.c{inset:28%;animation-duration:50s;animation-direction:reverse}
+@keyframes spin{to{transform:rotate(360deg)}}
+.core{position:absolute;inset:36%;border-radius:50%;background:#06063a;border:3px solid #e9d5ff;box-shadow:0 0 50px rgba(167,139,250,.8);display:grid;place-items:center}.core img{width:64%}
+.pl{position:absolute;left:var(--x);top:var(--y);transform:translate(-50%,-50%);min-height:40px;padding:6px 15px;border-radius:999px;border:2px solid var(--lav);background:#12095f;color:#fff;font:700 .82rem Poppins,sans-serif;white-space:nowrap;cursor:pointer;animation:fl 5s ease-in-out infinite;transition:background .25s,box-shadow .25s}
+.pl:nth-child(even){animation-delay:-2.5s}
+@keyframes fl{50%{margin-top:-7px}}
+.pl:hover,.pl.on{background:var(--v);box-shadow:0 0 24px var(--v)}
+.orbtxt{text-align:center;min-height:52px;color:#fff;font-weight:600}
+.rib{background:var(--v);overflow:hidden;transform:rotate(-1.5deg);margin:6px -12px;box-shadow:0 0 40px rgba(109,51,232,.7)}
+.rib div{display:flex;width:max-content;animation:mq 24s linear infinite}
+.rib span{padding:14px 0;font-weight:800;letter-spacing:.2em;font-size:.9rem;white-space:pre}
+@keyframes mq{to{transform:translateX(-50%)}}
+.cards{display:grid;gap:16px;margin-top:22px}
+.card,.glass{border:1.5px solid rgba(201,184,255,.5);border-radius:26px;background:rgba(255,255,255,.06);box-shadow:0 0 34px rgba(109,51,232,.35);padding:22px;transition:transform .3s,box-shadow .3s,border-color .3s}
+.card:hover,.card.rec{transform:translateY(-4px);border-color:#fff;box-shadow:0 0 50px rgba(139,92,246,.8)}
+.card svg{width:52px;height:52px;fill:none;stroke:var(--lav);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 0 8px var(--v))}
+.card .q{color:#fff;font-weight:600;margin:0 0 6px}
+.opts{display:grid;gap:10px;margin:20px 0}
+.opt{min-height:60px;padding:12px 22px;text-align:left;border-radius:999px;border:2px solid var(--lav);background:rgba(255,255,255,.06);color:#fff;font:600 1rem Poppins,sans-serif;cursor:pointer;transition:.25s}
+.opt:hover{box-shadow:0 0 26px rgba(139,92,246,.7);transform:translateX(4px)}
+.opt.sel{background:var(--v);border-color:#fff;box-shadow:0 0 34px var(--v)}
+.opt:focus-visible,.pl:focus-visible,.chip input:focus-visible+span{outline:3px solid #fff;outline-offset:3px}
+.resp{border:1.5px dashed rgba(201,184,255,.6);border-radius:22px;padding:20px;min-height:90px}
+.resp.in{border-style:solid;border-color:#fff;box-shadow:0 0 34px rgba(109,51,232,.6);animation:pop .5s}
+@keyframes pop{from{opacity:0;transform:translateY(10px)}}
+.resp strong{display:block;color:var(--lav);margin-bottom:4px}.resp p{color:#fff;font-size:1.05rem}
+.game{text-align:center}
+.reels{display:flex;gap:12px;justify-content:center;margin:22px 0}
+.reel{width:min(28vw,130px);aspect-ratio:.9;border-radius:22px;border:2px solid var(--lav);background:#1b0e86;box-shadow:0 0 30px rgba(167,139,250,.55);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:6px}
+.reel i{font-style:normal;font-weight:800;width:54px;height:54px;border-radius:50%;background:#e9e3ff;color:var(--ink);display:grid;place-items:center;font-size:1.5rem}.reel b{font-size:.78rem}
+.win{max-width:420px;margin:0 auto 16px;border:1.5px solid rgba(201,184,255,.6);border-radius:22px;padding:16px;background:rgba(109,51,232,.3)}
+.win h3{margin:0;color:var(--lav);letter-spacing:.04em;font-size:1.6rem}
+.game .go{max-width:360px}
+.reg{display:grid;gap:22px}
+.info{display:flex;gap:14px;align-items:center;border:1.5px solid rgba(201,184,255,.4);border-radius:18px;padding:14px 18px;background:rgba(255,255,255,.05);margin-bottom:12px}
+.info small{display:block;font-size:.68rem;letter-spacing:.14em;font-weight:800;color:var(--lav)}.info b{font-size:1.02rem}
+form{background:linear-gradient(160deg,#f6f3ff,#d9d0ff);color:var(--ink);border-radius:26px;padding:24px;box-shadow:0 0 60px rgba(167,139,250,.6)}
+form h3{margin:0 0 12px;color:#4c1fc4;font-size:1.6rem;letter-spacing:0}
+form label.f{display:block;font-size:.8rem;font-weight:600;margin:12px 0 4px}
+form input[type=text],form input[type=email]{width:100%;min-height:50px;border-radius:14px;border:1.5px solid #cfc6f5;padding:10px 14px;font:inherit;color:var(--ink);background:#fff}
+.lock{background:#e3dbff;border:1.5px solid #b9a8f5;border-radius:12px;padding:8px 12px;font-size:.85rem;font-weight:600;color:#4c1fc4}
+.chips{display:flex;gap:8px;flex-wrap:wrap}.chip input{position:absolute;opacity:0}
+.chip span{display:inline-block;padding:10px 18px;border-radius:999px;border:1.5px solid #cfc6f5;background:#fff;font-weight:600;font-size:.9rem;cursor:pointer;min-height:44px}
+.chip input:checked+span{background:#5b21d8;border-color:#5b21d8;color:#fff}
+form .go{margin-top:18px}
+#ok{margin-top:14px;font-weight:600;color:#2a7a3b}
+.foot{text-align:center;font-size:.85rem;color:var(--lav);padding:34px 20px 50px}
+.foot a{color:#fff;display:inline-block;padding:8px 8px}
+@media(prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style></head>
+<body>
+<header class="top wrap"><img src="logo.svg" alt="UNICO logo"><span class="sep"></span><div><b>UNICO</b><small>Career development platform</small></div></header>
+<main>
+<section class="hero wrap">
+<div><p class="eye">YOU’RE INVITED</p>
+<h1>Your future starts <em>HERE.</em></h1>
+<p class="lead">A new chapter in your professional journey begins.</p>
+<span class="tag">GRAND OPENING</span><br>
+<a class="btn" href="#register">Reserve your spot →</a></div>
+<div><div class="orb">
+<div class="rg a"></div><div class="rg b"></div><div class="rg c"></div>
+<div class="core"><img src="logo.svg" alt=""></div>
+<button class="pl" data-t="companies" style="--x:50%;--y:5%">Companies</button>
+<button class="pl" data-t="intern" style="--x:84%;--y:26%">Internships</button>
+<button class="pl" data-t="students" style="--x:84%;--y:76%">Students</button>
+<button class="pl" data-t="net" style="--x:50%;--y:96%">Networking</button>
+<button class="pl" data-t="grads" style="--x:16%;--y:76%">Graduates</button>
+<button class="pl" data-t="cv" style="--x:16%;--y:26%">CV Building</button>
+</div><p class="orbtxt" id="orbtxt" aria-live="polite">Tap a topic to see what’s inside.</p></div>
+</section>
+<div class="rib" aria-hidden="true"><div><span>OPENING ✦ YOUR FUTURE STARTS HERE ✦ INTERNSHIPS ✦ NETWORKING ✦ </span><span>OPENING ✦ YOUR FUTURE STARTS HERE ✦ INTERNSHIPS ✦ NETWORKING ✦ </span></div></div>
+
+<section class="wrap" id="paths"><h2>Connect. Empower. Grow.</h2><p class="sub">Three ways in. Pick your door.</p>
+<div class="cards">
+<article class="card" data-k="connect"><svg viewBox="0 0 48 48"><circle cx="24" cy="11" r="5"/><circle cx="11" cy="35" r="5"/><circle cx="37" cy="35" r="5"/><path d="M21 16l-7 15M27 16l7 15M16 35h16"/></svg><h3>CONNECT</h3><p class="q">Your people are out there.</p><p>Events, networking, communities and student activities.</p><a class="pill" href="#register">Find my people</a></article>
+<article class="card" data-k="empower"><svg viewBox="0 0 48 48"><path d="M27 4L10 27h12l-3 17 19-25H26z"/></svg><h3>EMPOWER</h3><p class="q">Become more than your current skills.</p><p>Workshops, learning, challenges and personal growth.</p><a class="pill" href="#register">Level up</a></article>
+<article class="card" data-k="grow"><svg viewBox="0 0 48 48"><path d="M5 41h10V31h10V21h10V11h8"/><path d="M33 5h10v10"/></svg><h3>GROW</h3><p class="q">Turn potential into experience.</p><p>Internships, career opportunities and practical experience.</p><a class="pill" href="#register">See opportunities</a></article>
+</div></section>
+
+<section class="wrap" id="find"><h2>What are you looking for right now?</h2><p class="sub">Choose one. We’ll point you to the right door.</p>
+<div class="opts" role="radiogroup" aria-label="What are you looking for right now?">
+<button class="opt" role="radio" aria-checked="false" data-o="exp">I need experience.</button>
+<button class="opt" role="radio" aria-checked="false" data-o="meet">I want to meet people.</button>
+<button class="opt" role="radio" aria-checked="false" data-o="skill">I want to learn new skills.</button>
+<button class="opt" role="radio" aria-checked="false" data-o="fig">I’m still figuring it out.</button></div>
+<div class="resp" id="resp" aria-live="polite"><p style="margin:0">Your personal recommendation appears here.</p></div></section>
+
+<section class="wrap game" id="spin"><p class="eye">OPENING DAY GAME</p><h2>Spin your future.</h2>
+<p class="sub">Spin the reels and win a perk for the grand opening. Every spin wins something.</p>
+<div class="reels"><div class="reel"><i>W</i><b>Workshops</b></div><div class="reel"><i>I</i><b>Internships</b></div><div class="reel"><i>N</i><b>Networking</b></div></div>
+<div class="win" id="win" hidden></div>
+<button class="go" id="spinbtn">SPIN</button></section>
+
+<section class="wrap" id="register"><div class="reg">
+<div><h2>YOU’RE INVITED!</h2><p>Join us for the official opening of our first UNICO Career Hub.</p>
+<div class="info"><div><small>LOCATION</small><b>University Campus</b></div></div>
+<div class="info"><div><small>DATE</small><b>[Opening Date]</b></div></div>
+<div class="info"><div><small>TIME</small><b>[Opening Time]</b></div></div></div>
+<form id="f"><h3>Save your seat</h3>
+<div class="lock" id="lock">No prize yet. Try the spin above.</div>
+<label class="f" for="n">Full name</label><input type="text" id="n" name="name" placeholder="Your name" required autocomplete="name">
+<label class="f" for="e">Email</label><input type="email" id="e" name="email" placeholder="you@example.com" required autocomplete="email">
+<label class="f">I am a</label><div class="chips">
+<label class="chip"><input type="radio" name="role" value="Student" checked><span>Student</span></label>
+<label class="chip"><input type="radio" name="role" value="Graduate"><span>Graduate</span></label>
+<label class="chip"><input type="radio" name="role" value="Company"><span>Company</span></label></div>
+<button class="go" type="submit">REGISTER NOW</button><p id="ok" role="status" hidden></p></form>
+</div></section>
+</main>
+<footer class="foot"><div><a href="https://unico.example">Website</a><a href="https://instagram.com/unico">Instagram</a><a href="mailto:hello@unico.example">Contact</a><a href="https://unico.example/privacy">Privacy policy</a></div><p>© UNICO · Your Future Starts Here.</p></footer>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const FORM_ENDPOINT=""; /* paste a Formspree URL here to collect sign-ups, e.g. https://formspree.io/f/xxxxxxx */
+const T={companies:"Meet teams that are hiring students and graduates.",cv:"Turn what you’ve done into a CV that gets noticed.",intern:"Find real experience before you graduate.",students:"Your campus, your people, your next step.",grads:"Keep growing after the diploma.",net:"Your next opportunity can start with a conversation."};
+$$(".pl").forEach(b=>b.onclick=()=>{$$(".pl").forEach(x=>x.classList.toggle("on",x==b));$("#orbtxt").textContent=T[b.dataset.t]});
+const R={exp:["grow","Grow","You’re ready to turn what you know into what you can do. Start exploring internships and opportunities."],
+meet:["connect","Connect","Your next opportunity might start with a conversation. Find your people."],
+skill:["empower","Empower","Your potential doesn’t stop at the classroom. Discover workshops and experiences."],
+fig:["all","Connect, Empower or Grow","That’s a perfectly good place to start. Explore, try, and let your next step find you."]};
+R.skill[2]="Your potential doesn’t stop at the classroom. Discover workshops and experiences.";
+function pick(k){const r=R[k];$$(".opt").forEach(x=>{const on=x.dataset.o==k;x.classList.toggle("sel",on);x.setAttribute("aria-checked",on)});
+$$(".card").forEach(c=>c.classList.toggle("rec",r[0]=="all"||c.dataset.k==r[0]));
+const q=$("#resp");q.classList.remove("in");void q.offsetWidth;q.classList.add("in");
+q.innerHTML="<strong>We’d start with: "+r[1]+"</strong><p>"+r[2]+'</p><a class="btn" href="#register">Reserve my spot →</a>'}
+$$(".opt").forEach(b=>b.onclick=()=>pick(b.dataset.o));
+const pp=new URLSearchParams(location.search).get("path");if(R[pp])pick(pp);
+const S=[["Workshops","W","Workshop seat"],["Internships","I","Internship session seat"],["Networking","N","Networking night seat"],["CV Building","C","CV clinic seat"]];
+let prize="",spun=false;
+const rnd=()=>S[Math.floor(Math.random()*S.length)];
+function show(r,x){r.querySelector("i").textContent=x[1];r.querySelector("b").textContent=x[0]}
+$("#spinbtn").onclick=()=>{if(spun)return;spun=true;const b=$("#spinbtn");b.disabled=true;b.textContent="SPINNING…";
+const res=[rnd(),rnd(),rnd()],rl=$$(".reel");let n=0;
+const t=setInterval(()=>{rl.forEach((r,i)=>show(r,n<8+i*5?rnd():res[i]));n++;if(n>22){clearInterval(t);end(res)}},90)};
+function end(res){const c={};res.forEach(x=>c[x[0]]=(c[x[0]]||0)+1);
+const top=Object.entries(c).sort((a,b)=>b[1]-a[1])[0],it=S.find(x=>x[0]==top[0]);let h,m;
+if(top[1]==3){h="JACKPOT!";m="Three of a kind: "+it[0]+". You won: "+it[2]+"."}
+else if(top[1]==2){h="NICE WIN!";m="A pair of "+it[0]+". You won: "+it[2]+"."}
+else{h="EVERY SPIN WINS!";m="You won: "+res[0][2]+"."}
+prize=top[1]>1?it[2]:res[0][2];
+const w=$("#win");w.hidden=false;w.innerHTML="<h3>"+h+"</h3><p>"+m+'</p><a class="pill" href="#register">Claim your prize →</a>';
+$("#lock").textContent="Prize locked in: "+prize;$("#spinbtn").textContent="NO SPINS LEFT"}
+$("#f").onsubmit=async e=>{e.preventDefault();const d=Object.fromEntries(new FormData(e.target));d.prize=prize||"none";
+let ok=true,note="";
+if(FORM_ENDPOINT){try{const r=await fetch(FORM_ENDPOINT,{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify(d)});ok=r.ok}catch(x){ok=false}}
+else note=" (Demo mode: nothing was sent. Add a form endpoint in index.html to collect sign-ups.)";
+const o=$("#ok");o.hidden=false;o.style.color=ok?"#2a7a3b":"#b3261e";
+o.textContent=ok?"You’re in, "+d.name.split(" ")[0]+"! We’ll email you the details."+note:"Something went wrong. Please try again."};
+</script>
+</body></html>
